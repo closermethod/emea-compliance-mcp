@@ -1,0 +1,28 @@
+{
+  "actorSpecification": 1,
+  "name": "emea-compliance-mcp",
+  "title": "EMEA Compliance MCP — AI Agent Outbound for Europe",
+  "description": "The only MCP server purpose-built for AI agents selling into Europe. Country-specific buyer psychology (UK/IE/ES/DE/FR/NL/Nordics), GDPR-compliant cold email templates, EOR/global hiring objection handlers, multi-stakeholder navigation maps. Built from 5+ years of EMEA enterprise sales at Deel ($12B), Autodesk, Criteo. By Elisabeth Hitz.",
+  "version": "1.0.0",
+  "buildTag": "latest",
+  "dockerfile": "./Dockerfile",
+  "dockerContextDir": ".",
+  "storages": {
+    "dataset": {
+      "actorInputSchemaId": "INPUT_SCHEMA"
+    }
+  },
+  "input": "./input_schema.json",
+  "categories": [
+    "AI",
+    "AGENTS",
+    "MCP_SERVERS",
+    "BUSINESS",
+    "AUTOMATION"
+  ],
+  "seoTitle": "EMEA Compliance MCP for AI Agents | GDPR Outbound Europe",
+  "seoDescription": "MCP server for AI SDRs selling into Europe. UK, Germany, Spain, France, Ireland, Netherlands, Nordics. GDPR-compliant templates. EOR objection handlers. Built from 5+ yrs EMEA enterprise sales at Deel, Autodesk, Criteo.",
+  "isDeprecated": false,
+  "isAnonymouslyRunnable": true,
+  "isPublic": true
+}

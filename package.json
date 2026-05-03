@@ -1,0 +1,45 @@
+{
+  "name": "emea-compliance-mcp",
+  "version": "1.0.0",
+  "description": "EMEA Compliance & Outbound Intelligence MCP for AI agents — UK/IE/ES/DE/FR/NL/Nordics buyer psychology, GDPR-compliant outreach scripts, EOR/global hiring objection handlers. By Elisabeth Hitz.",
+  "main": "dist/main.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "npx ts-node src/main.ts"
+  },
+  "keywords": [
+    "mcp",
+    "emea",
+    "europe",
+    "compliance",
+    "gdpr",
+    "uk",
+    "germany",
+    "spain",
+    "france",
+    "ireland",
+    "netherlands",
+    "nordics",
+    "eor",
+    "global-hiring",
+    "ai-agent",
+    "sdr",
+    "outbound",
+    "b2b"
+  ],
+  "author": "Elisabeth Hitz <elibierhitz@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
