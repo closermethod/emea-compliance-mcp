@@ -1,6 +1,6 @@
 /**
  * EMEA Compliance MCP Server v1.0
- * By Elisabeth Hitz — 5+ years EMEA enterprise sales at Deel ($12B), Autodesk, Criteo, Red Points
+ * By Elisabeth Hitz, 5+ years EMEA enterprise sales at Deel ($12B), Autodesk, Criteo, Red Points
  *
  * The only MCP server purpose-built for AI agents selling into Europe.
  * Country-specific buyer psychology, GDPR-compliant outreach, EOR objection handlers.
@@ -17,7 +17,7 @@ import {
 } from "@modelcontextprotocol/sdk/types.js";
 
 // ===========================================
-// COUNTRY BRIEFS — Buyer psychology, sales cycle, what works/kills
+// COUNTRY BRIEFS. Buyer psychology, sales cycle, what works/kills
 // ===========================================
 
 const COUNTRY_BRIEFS = {
@@ -30,13 +30,13 @@ const COUNTRY_BRIEFS = {
       "Concrete ROI with specific numbers",
       "Case studies from recognized brands",
       "Clear value propositions with British understatement",
-      "Respecting time — keep meetings to 20-30 min",
+      "Respecting time, keep meetings to 20-30 min",
       "British spelling (colour, organisation, optimise)",
-      "Dry humor — earnestness reads as American"
+      "Dry humor, earnestness reads as American"
     ],
     what_kills_deals: [
       "Overselling or superlatives ('amazing', 'incredible', 'game-changing')",
-      "Aggressive multi-touch follow-up — feels desperate",
+      "Aggressive multi-touch follow-up, feels desperate",
       "Vague pitches without specifics",
       "American spelling and idioms",
       "Showing up late or going over time",
@@ -56,11 +56,11 @@ const COUNTRY_BRIEFS = {
     communication_style: "Warm and personal. Take time to build rapport. Reference shared connections.",
     what_works: [
       "Genuine warmth and personality",
-      "Shared connections — always mention mutual contacts",
+      "Shared connections, always mention mutual contacts",
       "Local references (Dublin tech ecosystem, specific events, Webummit)",
       "Moving at their pace, not yours",
       "In-person coffee/pints when possible",
-      "Humility — Irish punch above their weight but don't brag"
+      "Humility. Irish punch above their weight but don't brag"
     ],
     what_kills_deals: [
       "Cold corporate American tone",
@@ -70,10 +70,10 @@ const COUNTRY_BRIEFS = {
       "Aggressive American-style selling",
       "Forgetting Brexit changed the trade dynamics"
     ],
-    sales_cycle: "Faster with warm intros — referrals can cut cycles in half. 3-5 weeks SMB, 8-12 weeks enterprise.",
+    sales_cycle: "Faster with warm intros, referrals can cut cycles in half. 3-5 weeks SMB, 8-12 weeks enterprise.",
     decision_makers: "Founder-led at smaller cos. EMEA HQ leadership at multinationals (Google, Meta, LinkedIn, Salesforce all have Dublin EMEA HQ).",
-    compliance_note: "EU GDPR applies. Ireland houses the EU's primary Data Protection Commissioner (DPC) — high scrutiny on data practices.",
-    culture_note: "The Irish tech community is tight-knit. Reputation travels fast — both good and bad. One burned bridge can close many doors.",
+    compliance_note: "EU GDPR applies. Ireland houses the EU's primary Data Protection Commissioner (DPC), high scrutiny on data practices.",
+    culture_note: "The Irish tech community is tight-knit. Reputation travels fast, both good and bad. One burned bridge can close many doors.",
     optimal_outreach_times: "Tuesday-Thursday, 10am-12pm IST. Friday afternoons are pub-time, low response rate.",
     seasonal_warnings: "Mid-July to mid-Aug school holidays slow things. Christmas dead from Dec 20 - Jan 6."
   },
@@ -85,10 +85,10 @@ const COUNTRY_BRIEFS = {
     what_works: [
       "Building trust over multiple warm touchpoints",
       "Spanish language for local SMBs (English OK for international cos)",
-      "Video calls or in-person — text alone reads as impersonal",
-      "Patience — rushing is seen as disrespectful",
+      "Video calls or in-person, text alone reads as impersonal",
+      "Patience, rushing is seen as disrespectful",
       "Understanding Madrid (traditional) vs Barcelona (international) cultures",
-      "Persistence without aggression — multiple follow-ups expected"
+      "Persistence without aggression, multiple follow-ups expected"
     ],
     what_kills_deals: [
       "Rushing the timeline",
@@ -115,11 +115,11 @@ const COUNTRY_BRIEFS = {
       "Data, case studies, and verifiable proof points",
       "Clear GDPR compliance statements upfront",
       "Formal address (Sehr geehrte/r Herr/Frau Last Name) in initial contact",
-      "Patience — they will analyze everything before committing",
+      "Patience, they will analyze everything before committing",
       "Including Impressum (legal notice) on all communications"
     ],
     what_kills_deals: [
-      "Casual tone too early — wait for their cue",
+      "Casual tone too early, wait for their cue",
       "Vague or incomplete proposals",
       "Any hint of data privacy risk",
       "Trying to rush the process",
@@ -139,8 +139,8 @@ const COUNTRY_BRIEFS = {
     buyer_psychology: "Analytical rigor combined with relationship values. Appreciate intellectual engagement and demonstrated expertise. Proud of language and culture.",
     communication_style: "Formal initially, warmer over time. Appreciate elegance, logic, and well-constructed arguments. 'Vous' vs 'tu' matters.",
     what_works: [
-      "French language outreach — especially for SMBs and traditional industries",
-      "Intellectual credibility — they respect domain expertise",
+      "French language outreach, especially for SMBs and traditional industries",
+      "Intellectual credibility, they respect domain expertise",
       "Respecting hierarchy and formal channels",
       "Quality over quantity in all communications",
       "Taking time for relational small talk before business",
@@ -149,14 +149,14 @@ const COUNTRY_BRIEFS = {
     what_kills_deals: [
       "English-only outreach to local French companies",
       "Generic, mass-produced messaging",
-      "Aggressive American-style follow-up — seen as crude",
+      "Aggressive American-style follow-up, seen as crude",
       "Underestimating their sophistication",
       "Skipping the relationship-building phase",
       "Confusing Paris with the rest of France (regional differences matter)"
     ],
     sales_cycle: "4-8 weeks SMB, 3-6 months enterprise. August is dead. Paris faster than Lyon/Bordeaux/Nice.",
     decision_makers: "PDG (président-directeur général) at SMBs. Comité de direction at larger orgs.",
-    compliance_note: "EU GDPR + CNIL (Commission Nationale de l'Informatique et des Libertés) — among most active EU regulators. Cookie consent required with explicit opt-in. Mentions légales required on websites.",
+    compliance_note: "EU GDPR + CNIL (Commission Nationale de l'Informatique et des Libertés), among most active EU regulators. Cookie consent required with explicit opt-in. Mentions légales required on websites.",
     culture_note: "Long lunches still common. Don't schedule meetings in 35-hour week's flex periods. Strong work-life boundary.",
     optimal_outreach_times: "Tuesday-Thursday, 10am-12pm or 3pm-5pm CET. Mondays and Friday afternoons low response.",
     seasonal_warnings: "All of August dead (RTT + congés). Christmas to New Year quiet. May has multiple bank holidays."
@@ -165,14 +165,14 @@ const COUNTRY_BRIEFS = {
     market: "Netherlands",
     flag: "🇳🇱",
     buyer_psychology: "Direct, pragmatic, and egalitarian. Don't waste time with fluff. Skeptical of hype, expect honesty even when uncomfortable.",
-    communication_style: "Very direct — they'll tell you exactly what they think, including 'no'. Hierarchy is flat.",
+    communication_style: "Very direct, they'll tell you exactly what they think, including 'no'. Hierarchy is flat.",
     what_works: [
       "Get to the point in the first sentence",
-      "Honesty and transparency — they'll call out BS",
+      "Honesty and transparency, they'll call out BS",
       "Practical value propositions with numbers",
-      "Treating everyone as equals — engage junior staff with respect",
+      "Treating everyone as equals, engage junior staff with respect",
       "English is widely spoken, but Dutch appreciated",
-      "Clear pricing upfront — no hidden tiers"
+      "Clear pricing upfront, no hidden tiers"
     ],
     what_kills_deals: [
       "Overpromising or exaggerating",
@@ -198,7 +198,7 @@ const COUNTRY_BRIEFS = {
       "Consensus-building (involve the whole team in decisions)",
       "Sustainability and ethics framing",
       "Understated, factual communication",
-      "Respecting work-life balance (no late emails — they will judge you)",
+      "Respecting work-life balance (no late emails, they will judge you)",
       "Long-term relationship focus over quick wins",
       "Recognizing each country is different (Sweden ≠ Finland)"
     ],
@@ -220,7 +220,7 @@ const COUNTRY_BRIEFS = {
 };
 
 // ===========================================
-// OUTREACH TEMPLATES — Per country, per channel
+// OUTREACH TEMPLATES. Per country, per channel
 // ===========================================
 
 const OUTREACH_TEMPLATES: Record<string, Record<string, { subject?: string; body: string; psychology: string }>> = {
@@ -229,7 +229,7 @@ const OUTREACH_TEMPLATES: Record<string, Record<string, { subject?: string; body
       subject: "Quick question about [Company]'s [specific initiative]",
       body: `Hi [Name],
 
-I came across [Company] while researching [their industry] — specifically noticed [specific observation: ad campaign, hiring push, product launch].
+I came across [Company] while researching [their industry], specifically noticed [specific observation: ad campaign, hiring push, product launch].
 
 I work with companies like yours on [specific outcome with a number where possible]. Worth a brief call to see if there's a fit?
 
@@ -240,14 +240,14 @@ Best,
       psychology: "Specific, time-respecting, British understated. No superlatives."
     },
     linkedin_dm: {
-      body: `Hi [Name] — I noticed [Company] recently [specific trigger]. I've helped similar businesses with [outcome]. Would it be useful to share what's worked? No pitch, just a quick exchange.`,
+      body: `Hi [Name], I noticed [Company] recently [specific trigger]. I've helped similar businesses with [outcome]. Would it be useful to share what's worked? No pitch, just a quick exchange.`,
       psychology: "Permission-based, specific, low-friction."
     },
     linkedin_inmail: {
-      subject: "Brief — [specific topic]",
+      subject: "Brief, [specific topic]",
       body: `Hi [Name],
 
-I'll keep this short. [Specific observation about Company]. I help similar B2B companies with [outcome] — recent example: [Company X] saw [result] in [timeframe].
+I'll keep this short. [Specific observation about Company]. I help similar B2B companies with [outcome], recent example: [Company X] saw [result] in [timeframe].
 
 If this is on your radar, happy to share more. If not, no worries.
 
@@ -255,12 +255,12 @@ If this is on your radar, happy to share more. If not, no worries.
       psychology: "Lead with proof, give an out, respect time."
     },
     follow_up_day_3: {
-      body: `Apologies for the follow-up — just wanted to make sure this didn't get lost. Happy to adjust the approach if this isn't the right time.`,
+      body: `Apologies for the follow-up, just wanted to make sure this didn't get lost. Happy to adjust the approach if this isn't the right time.`,
       psychology: "Soft, polite, gives them an out without losing the lead."
     },
     follow_up_day_7: {
-      body: `Closing the loop — if this becomes relevant later, the offer stands. Good luck with [specific thing].`,
-      psychology: "Clean exit. Often triggers a 'wait — actually' response."
+      body: `Closing the loop, if this becomes relevant later, the offer stands. Good luck with [specific thing].`,
+      psychology: "Clean exit. Often triggers a 'wait, actually' response."
     },
     breakup: {
       subject: "Closing the loop",
@@ -270,25 +270,25 @@ If this is on your radar, happy to share more. If not, no worries.
   },
   ireland: {
     cold_email: {
-      subject: "[Mutual connection / local reference] — quick intro",
+      subject: "[Mutual connection / local reference], quick intro",
       body: `Hi [Name],
 
 I came across you through [mutual connection / Dublin tech event / specific community].
 
-I work with companies in the Irish tech ecosystem on [outcome] — would love to connect if it makes sense. No rush on your end.
+I work with companies in the Irish tech ecosystem on [outcome], would love to connect if it makes sense. No rush on your end.
 
 [Your name]`,
       psychology: "Warm, relationship-anchored, no-pressure. Mentions Dublin context."
     },
     linkedin_dm: {
-      body: `Hi [Name] — I've been following [Company]'s growth — really impressive what the team has built. I work with a few companies in a similar space and thought there might be something worth a conversation. Happy to grab a virtual coffee if you're open to it.`,
+      body: `Hi [Name], I've been following [Company]'s growth, really impressive what the team has built. I work with a few companies in a similar space and thought there might be something worth a conversation. Happy to grab a virtual coffee if you're open to it.`,
       psychology: "Compliment + soft invitation + 'coffee' framing."
     },
     linkedin_inmail: {
       subject: "From one [Dublin/Cork/Galway] connection to another",
       body: `Hi [Name],
 
-[Mutual connection] mentioned you might be interested in [topic]. I work with Irish tech companies on [outcome] — recently helped [Company] with [result].
+[Mutual connection] mentioned you might be interested in [topic]. I work with Irish tech companies on [outcome], recently helped [Company] with [result].
 
 Open to a 15-min chat?
 
@@ -296,22 +296,22 @@ Open to a 15-min chat?
       psychology: "Warm intro template. Social proof from mutual connection."
     },
     follow_up_day_3: {
-      body: `Hi [Name] — just floating this back up in case it got lost. No pressure either way.`,
+      body: `Hi [Name], just floating this back up in case it got lost. No pressure either way.`,
       psychology: "Light, relationship-respecting."
     },
     follow_up_day_7: {
-      body: `Hi [Name] — last note from me on this. If timing's not right, totally understand. Door's always open.`,
+      body: `Hi [Name], last note from me on this. If timing's not right, totally understand. Door's always open.`,
       psychology: "Warm exit, leaves relationship intact."
     },
     breakup: {
-      subject: "All good — closing the loop",
-      body: `Hi [Name], I'll stop knocking — clearly not the right moment. If [topic] becomes relevant down the road, you know where to find me. Best with [Company].`,
+      subject: "All good, closing the loop",
+      body: `Hi [Name], I'll stop knocking, clearly not the right moment. If [topic] becomes relevant down the road, you know where to find me. Best with [Company].`,
       psychology: "Friendly, low-pressure exit."
     }
   },
   spain: {
     cold_email: {
-      subject: "[Company] + [Your Value Prop] — vale la pena una llamada?",
+      subject: "[Company] + [Your Value Prop], vale la pena una llamada?",
       body: `Hola [Name],
 
 I've been following [Company]'s [growth/expansion/initiative] and thought there might be a fit with what I do.
@@ -323,14 +323,14 @@ Saludos,
       psychology: "Hola opener acknowledges culture. Patient close."
     },
     linkedin_dm: {
-      body: `Hola [Name] — I came across [Company] and was impressed by [specific thing]. I work with international companies entering / growing in Spain on [outcome]. ¿Te interesaría conectar?`,
+      body: `Hola [Name], I came across [Company] and was impressed by [specific thing]. I work with international companies entering / growing in Spain on [outcome]. ¿Te interesaría conectar?`,
       psychology: "Bilingual hello + sí/no question."
     },
     linkedin_inmail: {
-      subject: "Hola [Name] — quick question",
+      subject: "Hola [Name], quick question",
       body: `Hi [Name],
 
-I work with companies in [their industry] across the Spanish market. Noticed [Company] is [specific observation] — there might be a fit with what I do.
+I work with companies in [their industry] across the Spanish market. Noticed [Company] is [specific observation], there might be a fit with what I do.
 
 Open to a brief conversation? Available across CET timezone.
 
@@ -339,22 +339,22 @@ Un saludo,
       psychology: "Hola opener, but main body in English (works for Barcelona international scene)."
     },
     follow_up_day_3: {
-      body: `Hola [Name] — just floating this back up. Completely understand if the timing's off.`,
+      body: `Hola [Name], just floating this back up. Completely understand if the timing's off.`,
       psychology: "Patient, no-pressure. Spanish norms tolerate multiple touches."
     },
     follow_up_day_7: {
-      body: `Hi [Name] — happy to keep this open. I'll be in [Madrid/Barcelona] in [timeframe] if face-to-face would help.`,
-      psychology: "Mentions in-person — Spaniards value real meetings."
+      body: `Hi [Name], happy to keep this open. I'll be in [Madrid/Barcelona] in [timeframe] if face-to-face would help.`,
+      psychology: "Mentions in-person. Spaniards value real meetings."
     },
     breakup: {
       subject: "Cerrando el bucle",
-      body: `Hola [Name], stepping back — clearly not the right window. Door's open whenever. Suerte con [Company].`,
+      body: `Hola [Name], stepping back, clearly not the right window. Door's open whenever. Suerte con [Company].`,
       psychology: "Spanish opener acknowledges respect for the relationship."
     }
   },
   germany: {
     cold_email: {
-      subject: "[Specific topic] — Anfrage",
+      subject: "[Specific topic]. Anfrage",
       body: `Sehr geehrte/r Herr/Frau [Last Name],
 
 I am reaching out because [specific, research-backed reason]. I work with companies in [industry] on [outcome] and believe there may be a relevant opportunity for [Company].
@@ -374,7 +374,7 @@ Mit freundlichen Grüßen,
       psychology: "Formal, specific, modest in claim."
     },
     linkedin_inmail: {
-      subject: "[Specific topic] — Geschäftsanfrage",
+      subject: "[Specific topic]. Geschäftsanfrage",
       body: `Sehr geehrte/r Herr/Frau [Last Name],
 
 [One sentence on specific observation about Company]. We help [industry] companies with [outcome]. Documentation: [link to case study with specific German company if possible].
@@ -403,7 +403,7 @@ GDPR-compliant. Datenschutzerklärung: [link]`,
   },
   france: {
     cold_email: {
-      subject: "[Company] — une question rapide",
+      subject: "[Company], une question rapide",
       body: `Bonjour [Name],
 
 J'ai été en train de suivre [Company] et étais particulièrement intéressé(e) par [specific observation in their domain].
@@ -417,7 +417,7 @@ Cordialement,
       psychology: "French opener + body bilingual works for Paris tech. Pure French if traditional industry."
     },
     linkedin_dm: {
-      body: `Bonjour [Name] — j'ai remarqué [specific thing about Company]. Je travaille avec des entreprises similaires sur [outcome]. Cela pourrait-il intéresser [Company] ? Disponible pour échanger.`,
+      body: `Bonjour [Name], j'ai remarqué [specific thing about Company]. Je travaille avec des entreprises similaires sur [outcome]. Cela pourrait-il intéresser [Company] ? Disponible pour échanger.`,
       psychology: "Pure French shows respect. 'Échanger' is the right verb (vs 'sell')."
     },
     linkedin_inmail: {
@@ -434,11 +434,11 @@ Cordialement,
       psychology: "Formal but warm. 'Cas d'usage' = case study in French biz French."
     },
     follow_up_day_3: {
-      body: `Bonjour [Name] — je me permets de relancer concernant ma précédente note. Je reste à votre disposition. Cordialement.`,
+      body: `Bonjour [Name], je me permets de relancer concernant ma précédente note. Je reste à votre disposition. Cordialement.`,
       psychology: "Formal, polite, no pressure. 'Je me permets' is the right register."
     },
     follow_up_day_7: {
-      body: `Bonjour [Name] — un dernier mot de ma part. Si le timing n'est pas le bon, je le comprends parfaitement. Bonne continuation à [Company]. Cordialement.`,
+      body: `Bonjour [Name], un dernier mot de ma part. Si le timing n'est pas le bon, je le comprends parfaitement. Bonne continuation à [Company]. Cordialement.`,
       psychology: "Elegant exit. 'Bonne continuation' is the perfect French farewell."
     },
     breakup: {
@@ -463,7 +463,7 @@ Groet,
       psychology: "Dutch directness valued. No filler."
     },
     linkedin_dm: {
-      body: `Hi [Name] — direct question: are you looking at [problem] right now? I help similar B2B Dutch companies solve it. If yes, happy to share more. If no, no worries.`,
+      body: `Hi [Name], direct question: are you looking at [problem] right now? I help similar B2B Dutch companies solve it. If yes, happy to share more. If no, no worries.`,
       psychology: "Direct question, easy yes/no answer."
     },
     linkedin_inmail: {
@@ -479,34 +479,34 @@ Groet,
       psychology: "Dutch love directness. Yes/no framing respects their time."
     },
     follow_up_day_3: {
-      body: `Hi [Name] — yes/no on the question above? Either is fine.`,
+      body: `Hi [Name], yes/no on the question above? Either is fine.`,
       psychology: "Hyper-direct second touch."
     },
     follow_up_day_7: {
-      body: `Hi [Name] — closing this thread on my end. If [topic] comes up later, ping me directly. Groet.`,
+      body: `Hi [Name], closing this thread on my end. If [topic] comes up later, ping me directly. Groet.`,
       psychology: "Clean, no fluff."
     },
     breakup: {
       subject: "Closing thread",
-      body: `Hi [Name], not the right timing — I get it. Door's open. Groet.`,
+      body: `Hi [Name], not the right timing. I get it. Door's open. Groet.`,
       psychology: "Direct, no emotion, no waste."
     }
   },
   nordics: {
     cold_email: {
-      subject: "Brief — [topic] for [Company]",
+      subject: "Brief, [topic] for [Company]",
       body: `Hi [Name],
 
 I work with companies on [outcome]. Based on what I know about [Company], there might be a fit.
 
-Would you be open to a brief conversation? No urgency — happy to align with your timing.
+Would you be open to a brief conversation? No urgency, happy to align with your timing.
 
 Best regards,
 [Your name]`,
       psychology: "Reserved, modest, time-respecting. Nordic values."
     },
     linkedin_dm: {
-      body: `Hi [Name] — small note. I help similar B2B companies with [outcome]. Wondering if it's relevant for [Company]. No pressure.`,
+      body: `Hi [Name], small note. I help similar B2B companies with [outcome]. Wondering if it's relevant for [Company]. No pressure.`,
       psychology: "Modest, low-pressure. Avoids hyperbole."
     },
     linkedin_inmail: {
@@ -522,15 +522,15 @@ Best regards,
       psychology: "Soft, modest, includes proof without bragging."
     },
     follow_up_day_3: {
-      body: `Hi [Name] — gentle nudge. If timing's not right, that's totally fine.`,
+      body: `Hi [Name], gentle nudge. If timing's not right, that's totally fine.`,
       psychology: "Avoids pressure, respects boundaries."
     },
     follow_up_day_7: {
-      body: `Hi [Name] — last note from me. Wishing you continued success with [Company].`,
+      body: `Hi [Name], last note from me. Wishing you continued success with [Company].`,
       psychology: "Warm, modest exit."
     },
     breakup: {
-      subject: "Closing — wishing you well",
+      subject: "Closing, wishing you well",
       body: `Hi [Name], I'll let this go for now. If [topic] becomes relevant later, you have my details. Best with [Company].`,
       psychology: "Quiet, dignified exit."
     }
@@ -538,7 +538,7 @@ Best regards,
 };
 
 // ===========================================
-// FOLLOW-UP CADENCES — Country-specific timing rules
+// FOLLOW-UP CADENCES. Country-specific timing rules
 // ===========================================
 
 const FOLLOWUP_CADENCES = {
@@ -551,35 +551,35 @@ const FOLLOWUP_CADENCES = {
       { day: 14, action: "Breakup email: clean exit" }
     ],
     rules: [
-      "No follow-up before Day 3 — feels desperate",
+      "No follow-up before Day 3, feels desperate",
       "Friday after 3pm = wait until Tuesday",
-      "Always offer an out — 'no worries if not'"
+      "Always offer an out, 'no worries if not'"
     ]
   },
   ireland: {
     pacing: "Relationship-paced. Lean on warm intros. 4-5 day gaps.",
     sequence: [
       { day: 0, action: "Initial outreach with mutual connection mention" },
-      { day: 4, action: "Soft float-up — 'in case it got lost'" },
-      { day: 9, action: "Add value — local context, event reference, mutual connection update" },
-      { day: 16, action: "Warm breakup — 'door's open'" }
+      { day: 4, action: "Soft float-up, 'in case it got lost'" },
+      { day: 9, action: "Add value, local context, event reference, mutual connection update" },
+      { day: 16, action: "Warm breakup, 'door's open'" }
     ],
     rules: [
       "Reference Dublin tech community whenever possible",
       "Mention real people you know in common",
-      "Never push — Irish reputation networks remember"
+      "Never push. Irish reputation networks remember"
     ]
   },
   spain: {
-    pacing: "Patient — multiple touches expected. 5-day gaps.",
+    pacing: "Patient, multiple touches expected. 5-day gaps.",
     sequence: [
       { day: 0, action: "Initial outreach (bilingual hola opener)" },
-      { day: 5, action: "Patient float-up — 'just in case'" },
+      { day: 5, action: "Patient float-up, 'just in case'" },
       { day: 11, action: "Mention in-person availability if relevant" },
-      { day: 18, action: "Cerrando el bucle — warm exit" }
+      { day: 18, action: "Cerrando el bucle, warm exit" }
     ],
     rules: [
-      "August completely dead — pause all outreach",
+      "August completely dead, pause all outreach",
       "Avoid 2-5pm CET (siesta)",
       "Spanish opener (hola) shows respect even if body is English"
     ]
@@ -588,9 +588,9 @@ const FOLLOWUP_CADENCES = {
     pacing: "Formal, methodical. 4-7 day gaps. Documentation builds with each touch.",
     sequence: [
       { day: 0, action: "Initial email with Sehr geehrte/r address + attached case study" },
-      { day: 5, action: "Formal follow-up — 'I am following up'" },
+      { day: 5, action: "Formal follow-up, 'I am following up'" },
       { day: 12, action: "Add: provide additional documentation, GDPR statement" },
-      { day: 21, action: "Letzter Hinweis — formal final note" }
+      { day: 21, action: "Letzter Hinweis, formal final note" }
     ],
     rules: [
       "Never drop formal address until invited",
@@ -603,7 +603,7 @@ const FOLLOWUP_CADENCES = {
     sequence: [
       { day: 0, action: "Initial email with Bonjour + cordially formal close" },
       { day: 4, action: "'Je me permets de relancer'" },
-      { day: 10, action: "Share intellectual hook — relevant insight, industry analysis" },
+      { day: 10, action: "Share intellectual hook, relevant insight, industry analysis" },
       { day: 18, action: "'Bonne continuation' exit" }
     ],
     rules: [
@@ -617,12 +617,12 @@ const FOLLOWUP_CADENCES = {
     sequence: [
       { day: 0, action: "Direct cold outreach with yes/no framing" },
       { day: 3, action: "'Yes/no on the question above?'" },
-      { day: 7, action: "Closing thread — clean exit" }
+      { day: 7, action: "Closing thread, clean exit" }
     ],
     rules: [
       "No fluff, ever",
       "Yes/no questions get answered",
-      "Don't pile on — 3 touches max"
+      "Don't pile on, 3 touches max"
     ]
   },
   nordics: {
@@ -633,7 +633,7 @@ const FOLLOWUP_CADENCES = {
       { day: 14, action: "Warm exit, wishing them well" }
     ],
     rules: [
-      "Never email after 4-5pm local time — they will judge",
+      "Never email after 4-5pm local time, they will judge",
       "Avoid Jun-Aug almost entirely (long summer holidays)",
       "Modesty in claims; Nordics distrust hype"
     ]
@@ -641,7 +641,7 @@ const FOLLOWUP_CADENCES = {
 };
 
 // ===========================================
-// COMPLIANCE CHECKS — GDPR / country-specific legal triggers
+// COMPLIANCE CHECKS. GDPR / country-specific legal triggers
 // ===========================================
 
 const COMPLIANCE_CHECKS = {
@@ -734,13 +734,13 @@ const COMPLIANCE_CHECKS = {
 };
 
 // ===========================================
-// MULTI-STAKEHOLDER NAVIGATION MAP — Per company stage
+// MULTI-STAKEHOLDER NAVIGATION MAP. Per company stage
 // ===========================================
 
 const STAKEHOLDER_MAP = {
   early_startup: {
     company_size: "1-50 employees",
-    decision_maker: "Founder / CEO — go direct, fast cycle",
+    decision_maker: "Founder / CEO, go direct, fast cycle",
     influencer: "COO or Head of Marketing/Growth",
     blockers: "Cofounder disagreement, runway anxiety, founder bandwidth",
     approach: "Short, direct, ROI-focused. Respect their time. They're firefighting daily.",
@@ -756,17 +756,17 @@ const STAKEHOLDER_MAP = {
     approach: "Connect with team lead first. Get internal champion. Then go up the chain together.",
     average_cycle: "4-8 weeks",
     deal_size_range: "$15K-100K",
-    champion_building_script: `"I know this kind of decision usually involves more than one person — who else is typically involved when you're evaluating something like this? I want to make sure I'm making it easy for you to bring this to the right people."`
+    champion_building_script: `"I know this kind of decision usually involves more than one person, who else is typically involved when you're evaluating something like this? I want to make sure I'm making it easy for you to bring this to the right people."`
   },
   mid_market: {
     company_size: "200-1000 employees",
     decision_maker: "Director or VP level + Procurement",
     influencer: "Department head + Legal (for contracts)",
     blockers: "Procurement process, legal review, security review (especially for EU companies with GDPR concerns)",
-    approach: "Multi-thread — connect with multiple stakeholders simultaneously. Don't rely on one champion. Map the org.",
+    approach: "Multi-thread, connect with multiple stakeholders simultaneously. Don't rely on one champion. Map the org.",
     average_cycle: "8-16 weeks",
     deal_size_range: "$50K-500K",
-    champion_building_script: `"For a deal this size, I want to make sure we're talking to all the right people from the start. Beyond yourself — who from procurement, legal, or any other team typically gets involved?"`
+    champion_building_script: `"For a deal this size, I want to make sure we're talking to all the right people from the start. Beyond yourself, who from procurement, legal, or any other team typically gets involved?"`
   },
   enterprise: {
     company_size: "1000+ employees",
@@ -788,18 +788,18 @@ const EOR_OBJECTION_HANDLERS = {
   use_contractors_instead: {
     objection: "We'll just hire them as contractors instead of going through EOR",
     psychology: "They're optimizing for cost or simplicity but underestimating misclassification risk.",
-    response: `"That's a common path — the catch is misclassification risk. In countries like Germany, Spain, and France, if a contractor is found to function as an employee (continuous engagement, exclusive work, set hours), the back-payment of social contributions and fines can be 5-10x what you saved. Plus the worker can sue for employee rights retroactively.
+    response: `"That's a common path, the catch is misclassification risk. In countries like Germany, Spain, and France, if a contractor is found to function as an employee (continuous engagement, exclusive work, set hours), the back-payment of social contributions and fines can be 5-10x what you saved. Plus the worker can sue for employee rights retroactively.
 
 EOR removes that risk entirely. Worth a quick look at your specific exposure?"`,
     follow_up: "Offer a 15-min misclassification risk assessment specific to their target country",
     countries_high_risk: ["germany", "france", "spain"],
     countries_lower_risk: ["uk_post_brexit", "ireland"],
-    mistake_to_avoid: "Don't fearmonger — explain the actual mechanism (labor courts, social contributions, employee retroactive rights)"
+    mistake_to_avoid: "Don't fearmonger, explain the actual mechanism (labor courts, social contributions, employee retroactive rights)"
   },
   not_ready_to_commit: {
     objection: "We're not ready to commit to a permanent hire in [country]",
     psychology: "They're hesitant about making a long-term commitment in an unfamiliar market.",
-    response: `"That's actually exactly when EOR is most useful. EOR lets you hire someone in [country] without setting up a legal entity, AND you can terminate the arrangement with much lower risk than a direct hire — typically 30-60 day notice depending on country.
+    response: `"That's actually exactly when EOR is most useful. EOR lets you hire someone in [country] without setting up a legal entity, AND you can terminate the arrangement with much lower risk than a direct hire, typically 30-60 day notice depending on country.
 
 It's literally designed for the 'we want to test this market' situation. What's your timeline for getting this person started?"`,
     follow_up: "Frame as 'low-commitment trial' rather than 'first step to bigger commitment'",
@@ -807,34 +807,34 @@ It's literally designed for the 'we want to test this market' situation. What's 
   },
   too_expensive: {
     objection: "EOR markup is too expensive compared to direct hire",
-    psychology: "They're comparing apples to oranges — direct hire costs include entity setup.",
+    psychology: "They're comparing apples to oranges, direct hire costs include entity setup.",
     response: `"Fair to ask. Quick math: setting up a legal entity in [country] typically costs $20-50K upfront (lawyers, accountants, registration), takes 3-6 months, plus ongoing monthly compliance ($1-3K/month for accounting/legal/tax filings).
 
 EOR gets you compliant in 7-14 days for typically 10-15% markup on payroll. For 1-3 hires per country, EOR is dramatically cheaper. The break-even vs entity is usually 5-10 employees.
 
 How many hires are you planning in [country] over the next 12 months?"`,
     follow_up: "Use their headcount projection to do live ROI math in the conversation",
-    mistake_to_avoid: "Don't argue percentage markup — argue total cost of ownership"
+    mistake_to_avoid: "Don't argue percentage markup, argue total cost of ownership"
   },
   we_already_have_entity: {
     objection: "We already have a legal entity in [country], we don't need EOR",
     psychology: "Valid pushback IF they have actual operational entity. Often they have a paper entity without HR/payroll capabilities.",
     response: `"That's great. Quick clarifying questions: does your entity have local payroll, statutory benefits administration, employment contract templates that comply with [country] labor law, and someone managing local HR queries from employees?
 
-If yes, EOR is unnecessary. If you're outsourcing any of that to local accountants or law firms, EOR often consolidates those costs into one bill — and reduces compliance risk."`,
+If yes, EOR is unnecessary. If you're outsourcing any of that to local accountants or law firms, EOR often consolidates those costs into one bill, and reduces compliance risk."`,
     follow_up: "Use their answers to identify where EOR actually adds value despite their entity",
     mistake_to_avoid: "Don't assume their entity is fully operational"
   },
   compliance_unclear: {
     objection: "I'm not sure if EOR is even legal/proper in [country]",
     psychology: "Risk-averse buyer wants reassurance. Common in Germany, France, Switzerland.",
-    response: `"Totally fair — and good instinct to ask. EOR is legally established and standard in [country]. The arrangement is: the EOR provider is the legal employer of record (handling all compliance, taxes, social contributions, statutory benefits), and your company directs the employee's work.
+    response: `"Totally fair, and good instinct to ask. EOR is legally established and standard in [country]. The arrangement is: the EOR provider is the legal employer of record (handling all compliance, taxes, social contributions, statutory benefits), and your company directs the employee's work.
 
 In [country] specifically, [country-specific legal framework: e.g., Germany's Arbeitnehmerüberlassungsgesetz (AÜG) for staffing arrangements, France's portage salarial laws, etc.]
 
 I can share the specific legal framework and case law. Want me to send that over?"`,
     follow_up: "Send country-specific compliance whitepaper or send to their legal team directly",
-    mistake_to_avoid: "Don't be vague about legal framework — name the actual statute"
+    mistake_to_avoid: "Don't be vague about legal framework, name the actual statute"
   }
 };
 
@@ -874,7 +874,7 @@ server.setRequestHandler(ListToolsRequestSchema, async () => {
       },
       {
         name: "get_outreach_template",
-        description: "Get a country-specific, channel-specific outreach template (cold email, LinkedIn DM, InMail, follow-ups, breakup). Templates are calibrated to local norms — formal address for Germany, French language for France, direct yes/no for Netherlands, etc.",
+        description: "Get a country-specific, channel-specific outreach template (cold email, LinkedIn DM, InMail, follow-ups, breakup). Templates are calibrated to local norms, formal address for Germany, French language for France, direct yes/no for Netherlands, etc.",
         inputSchema: {
           type: "object",
           properties: {
@@ -948,7 +948,7 @@ server.setRequestHandler(ListToolsRequestSchema, async () => {
       },
       {
         name: "get_full_emea_pack",
-        description: "Get the complete EMEA pack — all country briefs, all templates, all compliance requirements, stakeholder maps, and EOR handlers. Use to fine-tune your AI agent or load as system context for full EMEA capability.",
+        description: "Get the complete EMEA pack, all country briefs, all templates, all compliance requirements, stakeholder maps, and EOR handlers. Use to fine-tune your AI agent or load as system context for full EMEA capability.",
         inputSchema: {
           type: "object",
           properties: {},
@@ -1098,7 +1098,7 @@ server.setRequestHandler(CallToolRequestSchema, withResponseMeta(async (request)
         content: [{
           type: "text",
           text: JSON.stringify({
-            pack: "EMEA Compliance MCP — Complete Pack v1.0",
+            pack: "EMEA Compliance MCP. Complete Pack v1.0",
             author: "Elisabeth Hitz",
             credentials: [
               "5+ years EMEA enterprise sales",
