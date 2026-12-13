@@ -1,8 +1,8 @@
-# EMEA Compliance MCP — AI Agent Outbound for Europe
+# EMEA Compliance MCP. AI Agent Outbound for Europe
 
 **The only MCP server purpose-built for AI agents selling into Europe.**
 
-By [Elisabeth Hitz](https://www.linkedin.com/in/elisabethhitz) — 5+ years EMEA enterprise sales at Deel ($12B), Autodesk, Criteo, Red Points.
+By [Elisabeth Hitz](https://www.linkedin.com/in/elisabethhitz), 5+ years EMEA enterprise sales at Deel ($12B), Autodesk, Criteo, Red Points.
 
 ---
 
@@ -10,9 +10,9 @@ By [Elisabeth Hitz](https://www.linkedin.com/in/elisabethhitz) — 5+ years EMEA
 
 Most AI SDR platforms (11x, Artisan, Alta, Landbase) are built by US founders for US buyers. They fall apart the moment they cross the Atlantic.
 
-EMEA is not one market. **The UK buyer wants data. The German buyer wants documentation and process. The Spanish buyer needs trust over time. The French buyer expects intellectual rigor — in French. The Dutch buyer wants you to get to the point in the first sentence.**
+EMEA is not one market. **The UK buyer wants data. The German buyer wants documentation and process. The Spanish buyer needs trust over time. The French buyer expects intellectual rigor, in French. The Dutch buyer wants you to get to the point in the first sentence.**
 
-Generic outreach doesn't just underperform in EMEA — it **actively damages brand trust**, and once trust is gone in a European market, it's gone for years.
+Generic outreach doesn't just underperform in EMEA, it **actively damages brand trust**, and once trust is gone in a European market, it's gone for years.
 
 This MCP gives your AI agent **the localized human intelligence it cannot get from scraping the internet.**
 
@@ -28,25 +28,25 @@ This MCP gives your AI agent **the localized human intelligence it cannot get fr
 | `get_compliance_check` | GDPR + country-specific legal: UK GDPR, Impressum (DE), Mentions légales (FR), CNIL (FR), AEPD (ES), DPC (IE). Risks, fines, safe-harbor checklists. |
 | `get_stakeholder_map` | Multi-stakeholder navigation by company stage (early startup / growth / mid-market / enterprise). Decision-maker, influencer, blockers, champion-building script. |
 | `get_eor_objection_handler` | Built from 3+ years selling EOR at Deel and Multiplier. 5 most common objections with country-specific responses. |
-| `get_full_emea_pack` | Everything dumped — for fine-tuning or full agent context. |
+| `get_full_emea_pack` | Everything dumped, for fine-tuning or full agent context. |
 
 ---
 
 ## 🌍 Country Coverage
 
-🇬🇧 **UK** — Analytical, dry humor, 2-4 wk SMB cycle, UK GDPR
-🇮🇪 **Ireland** — Relationship-first, Dublin tech context, EU GDPR
-🇪🇸 **Spain** — Patient, hierarchical, 4-8 wks, August dead, AEPD
-🇩🇪 **Germany** — Process-first, formal address, 6-12 wks, BDSG + Impressum required
-🇫🇷 **France** — Intellectual rigor, French language, CNIL strictest on cookies
-🇳🇱 **Netherlands** — Direct, fast (2-4 wks), AVG
-🇸🇪 **Nordics** (SE/NO/DK/FI) — Modest, consensus, 3-6 wks, sustainability framing
+🇬🇧 **UK**. Analytical, dry humor, 2-4 wk SMB cycle, UK GDPR
+🇮🇪 **Ireland**. Relationship-first, Dublin tech context, EU GDPR
+🇪🇸 **Spain**. Patient, hierarchical, 4-8 wks, August dead, AEPD
+🇩🇪 **Germany**. Process-first, formal address, 6-12 wks, BDSG + Impressum required
+🇫🇷 **France**. Intellectual rigor, French language, CNIL strictest on cookies
+🇳🇱 **Netherlands**. Direct, fast (2-4 wks), AVG
+🇸🇪 **Nordics** (SE/NO/DK/FI). Modest, consensus, 3-6 wks, sustainability framing
 
 ---
 
 ## 💰 Pricing (Pay-Per-Event)
 
-Premium positioning — country-specific intelligence is irreplaceable for AI agents serving European buyers.
+Premium positioning, country-specific intelligence is irreplaceable for AI agents serving European buyers.
 
 | Event | Price |
 |---|---|
@@ -57,7 +57,7 @@ Premium positioning — country-specific intelligence is irreplaceable for AI ag
 | EOR objection handler | $0.10 |
 | Full EMEA pack dump | $1.00 |
 
-First **5 calls free** — try it on Claude Desktop, Cursor, or any MCP client.
+First **5 calls free**, try it on Claude Desktop, Cursor, or any MCP client.
 
 ---
 
@@ -89,7 +89,7 @@ Agent task: Mapping a 1500-employee French enterprise prospect
 ```
 Prospect (German HR Director): "We'll just hire as contractors instead of EOR"
 → get_eor_objection_handler({ eor_objection: "use_contractors_instead" })
-→ Returns: "In Germany, Spain, France — misclassification penalties can be 5-10x 
+→ Returns: "In Germany, Spain, France, misclassification penalties can be 5-10x 
    what you saved. Back-payment of social contributions plus fines plus retroactive 
    employee rights. EOR removes that risk entirely. Country-specific legal framework: 
    Germany's AÜG / France's portage salarial..."
@@ -169,7 +169,7 @@ If you're 11x, Artisan, Alta, Landbase, Outreach, Apollo, or building a similar 
 
 ## 👤 About the Author
 
-**Elisabeth Hitz** — Swiss-American B2B sales executive based in Barcelona.
+**Elisabeth Hitz**. Swiss-American B2B sales executive based in Barcelona.
 
 - 5+ years EMEA enterprise sales
 - Deel ($12B valuation), Autodesk, Criteo (268% quota), Red Points
