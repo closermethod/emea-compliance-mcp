@@ -959,7 +959,36 @@ server.setRequestHandler(ListToolsRequestSchema, async () => {
   };
 });
 
-server.setRequestHandler(CallToolRequestSchema, async (request) => {
+
+const RESPONSE_META = {
+  server: "emea-compliance-mcp",
+  version: "1.0.0",
+  content_last_updated: "2026-05",
+  author: "Elisabeth Hitz",
+  homepage: "https://mcp.elisabethhitz.com",
+  github: "https://github.com/closermethod/emea-compliance-mcp",
+  caveat: "General guidance compiled from practitioner experience. Laws, costs, fees and timelines change and differ by case. Not legal, tax, immigration or employment advice. Check primary sources or local counsel before acting."
+} as const;
+
+// Every answer carries a _meta stamp (what the content is, when it was last updated, and its limits),
+// so an agent or a person reading one answer on its own can judge how far to rely on it.
+function withResponseMeta(handler: (request: any) => Promise<any>) {
+  return async (request: any) => {
+    const res = await handler(request);
+    try {
+      const item = res?.content?.[0];
+      if (item && item.type === "text") {
+        const obj = JSON.parse(item.text);
+        if (obj && typeof obj === "object" && !Array.isArray(obj) && !obj._meta && !obj.meta) {
+          item.text = JSON.stringify({ ...obj, _meta: RESPONSE_META }, null, 2);
+        }
+      }
+    } catch { /* non-JSON answers pass through unchanged */ }
+    return res;
+  };
+}
+
+server.setRequestHandler(CallToolRequestSchema, withResponseMeta(async (request) => {
   const { name, arguments: args } = request.params;
 
   switch (name) {
@@ -1092,7 +1121,7 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
     default:
       throw new Error(`Unknown tool: ${name}`);
   }
-});
+}));
 
 async function main() {
   const transport = new StdioServerTransport();
