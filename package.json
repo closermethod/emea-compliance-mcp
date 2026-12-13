@@ -1,7 +1,7 @@
 {
   "name": "emea-compliance-mcp",
   "version": "1.0.0",
-  "description": "EMEA Compliance & Outbound Intelligence MCP for AI agents — UK/IE/ES/DE/FR/NL/Nordics buyer psychology, GDPR-compliant outreach scripts, EOR/global hiring objection handlers. By Elisabeth Hitz.",
+  "description": "EMEA Compliance & Outbound Intelligence MCP for AI agents. UK/IE/ES/DE/FR/NL/Nordics buyer psychology, GDPR-compliant outreach scripts, EOR/global hiring objection handlers. By Elisabeth Hitz.",
   "main": "dist/main.js",
   "type": "module",
   "scripts": {
